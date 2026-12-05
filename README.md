@@ -8,3 +8,7 @@ Addons for Final Fantasy XI on [Ashita v4](https://www.ashitaxi.com/).
 
 Each addon lives in its own folder. Copy that folder into `Ashita/addons/` and
 load it with `/addon load <name>`.
+
+## License
+
+[MIT](LICENSE)
